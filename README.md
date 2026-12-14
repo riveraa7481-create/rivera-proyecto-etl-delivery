@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="Banner/banner_food_delivery.png" width="100%">
+  <img src="Banner/Food_delivery.png" width="100%">
 </p>
 
 <h1 align="center">Proyecto Final Python – Pipeline ETL e Inteligencia de Mercado (Food Delivery)</h1>
@@ -136,8 +136,6 @@ Este proyecto me permitió aplicar los conocimientos de Python en un proceso ETL
 Además, reforcé el uso de Pandas para manipular DataFrames, PySpark para trabajar con datos en Spark y SQL para consultar información almacenada en Unity Catalog.
 
 Finalmente, mediante las visualizaciones pude representar los resultados y comprender mejor el comportamiento de los precios, las ciudades y las puntuaciones de los restaurantes dentro del mercado de Food Delivery.
-
-Este trabajo representa una oportunidad para seguir desarrollando mis habilidades en procesamiento, transformación y gestión de datos.
 
 ---
 
