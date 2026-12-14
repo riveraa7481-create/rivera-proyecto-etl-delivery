@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="Banner/Food_delivery.png" width="100%">
+   <img src="Banner/Food%20Delivery.png" width="100%">
 </p>
 
 <h1 align="center">Proyecto Final Python – Pipeline ETL e Inteligencia de Mercado (Food Delivery)</h1>
